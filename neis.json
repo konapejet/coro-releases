@@ -1,6 +1,6 @@
 {
-  "sha256" : "74fa4015c5c824f474c38bc1ee6f43ac1a45c0b04e53b0908714ed2e543dc3cd",
-  "signature" : "Mfb/SzFWV1l8g8C4qv1xXqMzZbEPrf0Kt+lZDciIaL35EmjL0D3Zfp0xweHR79uF8YW/QOvar3ki7q2EI7H/AQ==",
-  "url" : "https://github.com/konapejet/coro-releases/releases/download/neis-v0.45.2/Coro-NEIS-0.45.2.zip",
-  "version" : "0.45.2"
+  "sha256" : "8ca34f8f40f6d0f4932414d9843384a29b0a35305f7d7f9eda3bb16c04456530",
+  "signature" : "4swfMP56z9vSZTZdhb/zQp+KfbNEllQdDVQc9zH8pIjpWbZJTd0XRLtTFx5JQ9zOBnne9gHCzt9iEjQlTf98DA==",
+  "url" : "https://github.com/konapejet/coro-releases/releases/download/neis-v0.46.0/Coro-NEIS-0.46.0.zip",
+  "version" : "0.46.0"
 }
